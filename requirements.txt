@@ -1,0 +1,4 @@
+# Для Python 3.14 нужен свежий aiogram (новее ограничений pydantic<2.11 у 3.17).
+aiogram>=3.22.0
+aiosqlite>=0.20.0
+python-dotenv>=1.0.1

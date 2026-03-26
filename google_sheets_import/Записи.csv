@@ -1,0 +1,2 @@
+created_at,service,specialist,appointment_date,appointment_time,telegram_user_id,telegram_username,client_name,client_phone,status,note
+2025-03-26 12:00:00,Маникюр,Анна Иванова,2025-03-28,14:00,123456789,@test_user,Тест Клиент,+79001234567,тест,Пример строки — можно удалить после проверки бота
